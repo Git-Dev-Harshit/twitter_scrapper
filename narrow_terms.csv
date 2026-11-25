@@ -1,29 +1,32 @@
-hashtag,keywords
-,rent GPU
-,GPU rental
-,rent a GPU
-,GPUs for rent
-,idle GPU
-,idle GPUs
-,spare GPU capacity
-,GPU capacity available
-,need GPUs
-,looking for GPU compute
-,GPU compute expensive
-,cheap GPU cloud
-,GPU shortage
-,GPU hosting provider
-,GPU colocation
-,bare metal GPU
-,GPU cluster for sale
-,GPU servers for sale
-,selling my mining rig
-,mining rig unprofitable
-,H100 available
-,H100 for rent
-,RTX 4090 for rent
-,RTX 5090 for rent
-,runpod alternative
-,vast.ai alternative
-,fine-tuning GPU cost
-,inference GPU cost
+audience,hashtag,keywords
+renter,,"""need GPUs"" OR ""need a GPU"" OR ""need more GPUs"" OR ""need GPU compute"""
+renter,,"""looking for GPUs"" OR ""looking for a GPU"" OR ""looking for GPU compute"" OR ""looking for compute"""
+renter,,"""rent a GPU"" OR ""rent GPUs"" OR ""renting GPUs"" OR ""where can I rent"" GPU"
+renter,,"""cheap GPU"" OR ""cheapest GPU"" OR ""affordable GPU"" OR ""cheap cloud GPU"""
+renter,,"""GPU costs"" OR ""GPU bill"" OR ""GPUs are expensive"" OR ""GPU too expensive"""
+renter,,"""GPU shortage"" OR ""no GPU availability"" OR ""GPUs sold out"" OR ""out of GPU quota"""
+renter,,"""runpod alternative"" OR ""vast.ai alternative"" OR ""lambda labs alternative"" OR ""coreweave alternative"""
+renter,,"""rent H100"" OR ""H100 rental"" OR ""need H100"" OR ""H100 access"" OR ""H100 pricing"""
+renter,,"""rent 4090"" OR ""rent RTX 4090"" OR ""rent 5090"" OR ""cloud 4090"" OR ""4090 cloud"""
+renter,,"""GPU hours"" (need OR cost OR price OR cheap)"
+renter,,"(""fine-tuning"" OR ""fine tune"" OR finetune) GPU (cost OR cheap OR rent OR budget)"
+renter,,"""not enough VRAM"" OR ""need more VRAM"" OR ""out of VRAM"""
+renter,,"(""self-host"" OR ""self host"" OR ""host my own"") (LLM OR model) GPU"
+renter,,"ComfyUI (""cloud GPU"" OR ""rent a GPU"" OR ""no GPU"")"
+renter,,"""inference costs"" OR ""inference GPU"" OR ""GPU for inference"""
+provider,,"""idle GPU"" OR ""idle GPUs"" OR ""GPUs sitting idle"" OR ""GPU sitting idle"""
+provider,,"""spare GPU"" OR ""spare GPUs"" OR ""unused GPU"" OR ""unused GPUs"""
+provider,,"""monetize my GPU"" OR ""monetize GPUs"" OR ""earn with my GPU"" OR ""make money with my GPU"""
+provider,,"""rent out my GPU"" OR ""rent out GPUs"" OR ""rent out my 4090"" OR ""list my GPU"""
+provider,,"""passive income"" GPU"
+provider,,"""mining rig"" (unprofitable OR idle OR repurpose OR ""what to do"")"
+provider,,"""mining is dead"" OR ""mining not profitable"" OR ""mining isn't profitable"" OR ""GPU mining dead"""
+provider,,"""selling my GPUs"" OR ""selling my mining rig"" OR ""GPUs for sale"" OR ""GPU servers for sale"""
+provider,,"(""3090"" OR ""4090"" OR ""5090"") (idle OR ""rent out"" OR spare OR unused)"
+provider,,"(H100 OR H200 OR B200) (""for rent"" OR ""for lease"" OR ""available now"" OR ""capacity available"")"
+provider,,"""GPU capacity"" (available OR unused OR spare OR idle)"
+provider,,"""GPU servers"" (idle OR underutilized OR ""for lease"")"
+provider,,"""GPU colocation"" OR ""host my GPUs"" OR ""GPU hosting provider"""
+provider,,"(DePIN OR ""io.net"" OR akash OR ""render network"") GPU (provider OR earn OR rewards)"
+renter,#GPURental #GPUCloud,
+provider,#DePIN #idleGPU,
