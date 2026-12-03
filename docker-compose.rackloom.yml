@@ -1,0 +1,12 @@
+# X lead scraper. Isolated from the Rackloom stack: its own network, no published ports, capped CPU and memory.
+name: twscrapper
+services:
+  scraper:
+    build: { context: ., dockerfile: Dockerfile.rackloom }
+    image: twscrapper:local
+    container_name: twscrapper
+    restart: unless-stopped
+    volumes: [ ".:/data" ]
+    mem_limit: 1g
+    cpus: 1.0
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }
