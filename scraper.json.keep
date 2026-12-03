@@ -1,0 +1,10 @@
+{
+  "workers": 2,
+  "max_accounts_per_proxy": 1,
+  "pin_home_proxy": true,
+  "daily_request_cap": 300,
+  "session_minutes": [3, 6],
+  "account_rest_minutes": [30, 60],
+  "page_delay_seconds": [6, 15],
+  "breaker_threshold": 2
+}
